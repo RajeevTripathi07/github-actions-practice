@@ -4,7 +4,9 @@
 name: Auto Linter
 
 on:
-  push: "*.py"
+  push: 
+    paths: 
+      - "*.py"
 
 jobs:
   code:
