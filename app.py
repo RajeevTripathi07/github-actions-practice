@@ -2,6 +2,7 @@
 # This is a new comment
 # linting will happen
 from flask import Flask, render_template
+
 app = Flask(__name__)
 
 
